@@ -1,0 +1,107 @@
+.movie-card {
+  overflow: hidden;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.movie-card img {
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  object-fit: cover;
+  height: 375px;
+}
+
+.movie-card .card-body {
+  padding: 15px;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.movie-card .card-title {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.movie-backdrop {
+  color: white;
+}
+.search-component {
+  background-color: #f3f1f2;
+  padding: 20px;
+}
+
+/* Responsive styling for mobile */
+@media (max-width: 768px) {
+  .search-component {
+    padding: 15px;
+    width: 100%;
+  }
+
+  .search-component h2 {
+    font-size: 1.5rem;
+  }
+
+  .search-component p {
+    font-size: 0.9rem;
+  }
+
+  .px-5 {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  .search-form {
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .search-component {
+    padding: 15px 10px;
+    width: 100%;
+  }
+
+  .search-component h2 {
+    font-size: 1.2rem;
+  }
+
+  .px-5 {
+    padding-left: 0.5rem !important;
+    padding-right: 0.5rem !important;
+  }
+
+  .search-form {
+    width: 100% !important;
+  }
+
+  .search-component form {
+    margin: 0 !important;
+  }
+}
+
+/* Fix for horizontal scrolling */
+body {
+  overflow-x: hidden;
+}
+
+.row {
+  margin-right: 0;
+  margin-left: 0;
+}
+
+/* Improve responsive handling */
+@media (max-width: 576px) {
+  .row > * {
+    padding-right: calc(var(--bs-gutter-x) * 0.25);
+    padding-left: calc(var(--bs-gutter-x) * 0.25);
+  }
+
+  .card-img-top {
+    height: auto !important;
+    max-height: 300px !important;
+  }
+}
